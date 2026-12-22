@@ -6,6 +6,8 @@ SEPTA!mania（セプタマニア）は、慣れ親しんだ音ゲーの操作感
 
 > v1.0.0 を公開しました。[ダウンロードはこちら](https://github.com/aki0311-commits/-/releases/tag/v1.0.0)。
 
+🌐 **[SEPTA!mania 公式紹介ページ](https://aki0311-commits.github.io/-/)** — せぷたんが機能、スキン、ボム、初回設定をスクリーンショット付きで紹介します。
+
 ## SEPTAの4つの特徴
 
 | 特徴 | 内容 |
