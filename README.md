@@ -4,7 +4,9 @@
 
 SEPTA!mania（セプタマニア）は、慣れ親しんだ音ゲーの操作感・判定・スキンで osu!mania 7K を楽しむために開発した、Windows向けの独立したリズムゲームアプリです。
 
-> v1.0.0 を公開しました。[ダウンロードはこちら](https://github.com/aki0311-commits/-/releases/tag/v1.0.0)。
+> v1.0.1 を公開しました。[最新のダウンロードはこちら](https://github.com/aki0311-commits/-/releases/latest)。
+>
+> v1.0.1以降は起動後の選曲画面で更新通知を表示します。v1.0.0からはF2設定 → F10で更新を確認してください。
 
 🌐 **[SEPTA!mania 公式紹介ページ](https://aki0311-commits.github.io/-/)** — せぷたんが機能、スキン、ボム、初回設定をスクリーンショット付きで紹介します。
 
